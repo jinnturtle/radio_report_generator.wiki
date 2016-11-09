@@ -1,5 +1,4 @@
-### User instructions
-###### To process a report file:
+### Processing report files
 - Place the files you wish to process into the `raw_files` directory.
 - Run the executable.
 - Type in the name of the file you wish to process (if you write no extension, the program will assume `.csv` by default)
