@@ -1,6 +1,3 @@
-# Radio Report Generator
-Generate track play amount reports from DAD csv files
-
 ### User instructions
 ###### To process a report file:
 - Place the files you wish to process into the `raw_files` directory.
