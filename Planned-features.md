@@ -1,4 +1,4 @@
-Here resides information on features planned for upcoming versions
+Here resides information on features planned for upcoming versions.  
 Everything is subject to change.
 
 ### v1.1
